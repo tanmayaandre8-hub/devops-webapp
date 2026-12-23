@@ -1,4 +1,6 @@
-# Monitoring and Troubleshooting
+## Monitoring Execution
+
+The monitoring script checks disk usage, memory usage, CPU usage, and application health. It records timestamped results and reports warnings when problems are detected.# Monitoring and Troubleshooting
 
 The monitoring script checks:
 
