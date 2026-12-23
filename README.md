@@ -1,6 +1,4 @@
-# DevOps Web Application
-
-## Project Overview
+# DevOps Web Applicatio## Project Overview
 This project demonstrates deployment and management of a Flask web application on Ubuntu 24.04.
 
 ## Technologies Used
