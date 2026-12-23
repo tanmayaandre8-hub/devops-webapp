@@ -1,12 +1,7 @@
-<<<<<<< HEAD
 # DevOps Web Application
 
 ## Project Overview
-This is my DevOps End Term Project built using Python Flask and Ubuntu Linux.
-=======
-# DevOps Web Applicatio## Project Overview
-This project demonstrates deployment and management of a Flask web application on Ubuntu 24.04.
->>>>>>> feature/conflict-demo
+This DevOps End Term Project demonstrates deployment of a Flask web application using Ubuntu, Gunicorn, and Nginx.
 
 ## Technologies Used
 - Ubuntu 24.04
@@ -34,8 +29,9 @@ This project demonstrates deployment and management of a Flask web application o
 - config/ - Configuration files
 - scripts/ - Automation scripts
 - docs/ - Project documentation
-- logs/ - Monitoring logs
 
 ## Run Application
-```bash
-sudo systemctl start devops-webappcurl
+sudo systemctl start devops-webapp
+
+## Health Check
+curl http://127.0.0.1/health
