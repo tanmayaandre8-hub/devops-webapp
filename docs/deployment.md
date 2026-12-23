@@ -1,4 +1,6 @@
-# Application Deployment
+## Setup Requirements
+
+The setup script should be executed from the project directory. It installs the required Python dependencies, configures the application service, and sets up the Nginx reverse proxy.# Application Deployment
 
 ## Server
 Ubuntu 24.04 LTS
