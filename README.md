@@ -1,7 +1,7 @@
 # DevOps Web Application
 
 ## Project Overview
-This project demonstrates deployment and management of a Flask web application on Ubuntu 24.04.
+This is my DevOps End Term Project built using Python Flask and Ubuntu Linux.
 
 ## Technologies Used
 - Ubuntu 24.04
